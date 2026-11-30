@@ -1,7 +1,7 @@
 {
   "slug": "bolt-new-flow-engineering-for-code-agents",
   "url": "https://www.latent.space/p/bolt",
-  "crawled_at": "2026-11-23T19:51:22.316688+00:00",
+  "crawled_at": "2026-11-30T20:50:27.840378+00:00",
   "status": "ok",
   "http_status": 200,
   "final_url": "https://latent.space/p/bolt/",
@@ -11,13 +11,13 @@
   "meta_description": "The Stackblitz and Qodo CEOs dish on building production coding agents, from going viral as the hottest new consumer/low-code agent, to the gnarliest enterprise deployments for code/test agents.",
   "og_title": "Bolt.new, Flow Engineering for Code Agents, and >$8m ARR in 2 months as a Claude Wrapper \u2014 Latent Space",
   "og_description": "The Stackblitz and Qodo CEOs dish on building production coding agents, from going viral as the hottest new consumer/low-code agent, to the gnarliest enterprise deployments for code/test agents.",
-  "og_image": "https://i.ytimg.com/vi/swQLziqWgus/maxresdefault.jpg",
+  "og_image": "https://latent.space/og/card/post/bolt/9ba2a52195f23092177cda92826e88c97670e5cb7117fc9860a56663790342e9.png",
   "og_type": "article",
   "twitter_card": "summary_large_image",
-  "twitter_image": "https://i.ytimg.com/vi/swQLziqWgus/maxresdefault.jpg",
+  "twitter_image": "https://latent.space/og/card/post/bolt/9ba2a52195f23092177cda92826e88c97670e5cb7117fc9860a56663790342e9.png",
   "language": "en",
   "canonical_url": "https://latent.space/p/bolt/",
-  "word_count": 22535,
+  "word_count": 22538,
   "reading_time_min": 113,
   "outline": [
     {

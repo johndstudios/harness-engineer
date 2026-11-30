@@ -1,7 +1,7 @@
 {
   "slug": "every-agent-needs-a-box-aaron-levie",
   "url": "https://www.latent.space/p/box",
-  "crawled_at": "2026-11-23T19:52:01.791609+00:00",
+  "crawled_at": "2026-11-30T20:51:02.779676+00:00",
   "status": "ok",
   "http_status": 200,
   "final_url": "https://latent.space/p/box/",
@@ -11,13 +11,13 @@
   "meta_description": "Read Every Agent Needs a Box \u2014 Aaron Levie, Box from Latent Space, the AI Engineer publication.",
   "og_title": "Every Agent Needs a Box \u2014 Aaron Levie, Box \u2014 Latent Space",
   "og_description": "Read Every Agent Needs a Box \u2014 Aaron Levie, Box from Latent Space, the AI Engineer publication.",
-  "og_image": "https://i.ytimg.com/vi/mMbPEf4V_hE/maxresdefault.jpg",
+  "og_image": "https://latent.space/og/card/post/box/5a959bfdc22d00dd568ae7334d36d8752116e4965f128b68d83abc619885966c.png",
   "og_type": "article",
   "twitter_card": "summary_large_image",
-  "twitter_image": "https://i.ytimg.com/vi/mMbPEf4V_hE/maxresdefault.jpg",
+  "twitter_image": "https://latent.space/og/card/post/box/5a959bfdc22d00dd568ae7334d36d8752116e4965f128b68d83abc619885966c.png",
   "language": "en",
   "canonical_url": "https://latent.space/p/box/",
-  "word_count": 19867,
+  "word_count": 19870,
   "reading_time_min": 99,
   "outline": [
     {

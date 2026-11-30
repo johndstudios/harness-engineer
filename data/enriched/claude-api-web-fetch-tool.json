@@ -1,7 +1,7 @@
 {
   "slug": "claude-api-web-fetch-tool",
   "url": "https://simonwillison.net/2025/Sep/10/claude-web-fetch-tool/",
-  "crawled_at": "2026-11-23T19:51:36.680243+00:00",
+  "crawled_at": "2026-11-30T20:50:40.147138+00:00",
   "status": "ok",
   "http_status": 200,
   "final_url": "https://simonwillison.net/2025/Sep/10/claude-web-fetch-tool/",
@@ -18,7 +18,7 @@
   "author": "Simon Willison",
   "language": "en-gb",
   "canonical_url": "https://simonwillison.net/2025/Sep/10/claude-web-fetch-tool/",
-  "word_count": 772,
+  "word_count": 786,
   "reading_time_min": 4,
   "outline": [
     {

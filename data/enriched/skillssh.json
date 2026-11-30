@@ -1,7 +1,7 @@
 {
   "slug": "skillssh",
   "url": "https://skills.sh",
-  "crawled_at": "2026-11-23T19:53:13.892029+00:00",
+  "crawled_at": "2026-11-30T20:52:04.389879+00:00",
   "status": "ok",
   "http_status": 200,
   "final_url": "https://www.skills.sh/",
@@ -17,7 +17,7 @@
   "twitter_image": "https://www.skills.sh/og.jpeg",
   "language": "en",
   "canonical_url": "https://www.skills.sh",
-  "word_count": 699,
+  "word_count": 680,
   "reading_time_min": 3,
   "outline": [
     {
@@ -42,19 +42,15 @@
     },
     {
       "level": 3,
-      "text": "hyperframes-cli"
-    },
-    {
-      "level": 3,
       "text": "agent-browser"
     },
     {
       "level": 3,
-      "text": "hyperframes"
+      "text": "hyperframes-cli"
     },
     {
       "level": 3,
-      "text": "grill-me"
+      "text": "hyperframes"
     },
     {
       "level": 3,
@@ -63,6 +59,10 @@
     {
       "level": 3,
       "text": "media-use"
+    },
+    {
+      "level": 3,
+      "text": "grill-me"
     },
     {
       "level": 3,
@@ -82,7 +82,7 @@
     },
     {
       "level": 3,
-      "text": "grilling"
+      "text": "ui-taste"
     },
     {
       "level": 3,
@@ -94,19 +94,11 @@
     },
     {
       "level": 3,
-      "text": "ui-taste"
-    },
-    {
-      "level": 3,
       "text": "ai-video-generation"
     },
     {
       "level": 3,
       "text": "domain-modeling"
-    },
-    {
-      "level": 3,
-      "text": "hyperframes-animation"
     },
     {
       "level": 3,
@@ -118,6 +110,10 @@
     },
     {
       "level": 3,
+      "text": "hyperframes-animation"
+    },
+    {
+      "level": 3,
       "text": "diagnosing-bugs"
     },
     {
@@ -126,19 +122,23 @@
     },
     {
       "level": 3,
-      "text": "lark-doc"
-    },
-    {
-      "level": 3,
-      "text": "hyperframes-core"
-    },
-    {
-      "level": 3,
-      "text": "lark-contact"
+      "text": "remotion-best-practices"
     },
     {
       "level": 3,
       "text": "code-review"
+    },
+    {
+      "level": 3,
+      "text": "lark-doc"
+    },
+    {
+      "level": 3,
+      "text": "vercel-react-best-practices"
+    },
+    {
+      "level": 3,
+      "text": "lark-minutes"
     }
   ]
 }
