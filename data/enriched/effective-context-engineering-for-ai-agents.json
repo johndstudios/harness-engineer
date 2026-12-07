@@ -1,7 +1,7 @@
 {
   "slug": "effective-context-engineering-for-ai-agents",
   "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
-  "crawled_at": "2026-11-30T20:50:56.795111+00:00",
+  "crawled_at": "2026-12-07T21:26:08.054715+00:00",
   "status": "ok",
   "http_status": 200,
   "final_url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
@@ -19,7 +19,7 @@
   "publish_date": "2025-09-29",
   "language": "en",
   "canonical_url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
-  "word_count": 3124,
+  "word_count": 3121,
   "reading_time_min": 16,
   "outline": [
     {
@@ -52,11 +52,7 @@
     },
     {
       "level": 2,
-      "text": "Authors & acknowledgements"
-    },
-    {
-      "level": 3,
-      "text": "Acknowledgements"
+      "text": "Acknowledgments"
     }
   ]
 }

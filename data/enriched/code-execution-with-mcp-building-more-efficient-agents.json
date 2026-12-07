@@ -1,7 +1,7 @@
 {
   "slug": "code-execution-with-mcp-building-more-efficient-agents",
   "url": "https://www.anthropic.com/engineering/code-execution-with-mcp",
-  "crawled_at": "2026-11-30T20:50:45.777148+00:00",
+  "crawled_at": "2026-12-07T21:25:55.457488+00:00",
   "status": "ok",
   "http_status": 200,
   "final_url": "https://www.anthropic.com/research/code-execution-with-mcp",
@@ -19,7 +19,7 @@
   "publish_date": "2025-11-04",
   "language": "en",
   "canonical_url": "https://www.anthropic.com/research/code-execution-with-mcp",
-  "word_count": 1960,
+  "word_count": 1957,
   "reading_time_min": 10,
   "outline": [
     {
@@ -68,11 +68,7 @@
     },
     {
       "level": 2,
-      "text": "Authors & acknowledgements"
-    },
-    {
-      "level": 3,
-      "text": "Acknowledgements"
+      "text": "Acknowledgments"
     }
   ]
 }

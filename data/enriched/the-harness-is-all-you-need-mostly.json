@@ -1,27 +1,35 @@
 {
   "slug": "the-harness-is-all-you-need-mostly",
   "url": "https://github.blog/ai-and-ml/github-copilot/the-harness-is-all-you-need-mostly/",
-  "crawled_at": "2026-11-30T20:52:18.175365+00:00",
+  "crawled_at": "2026-12-07T21:27:34.467529+00:00",
   "status": "ok",
   "http_status": 200,
-  "final_url": "https://github.blog/ai-and-ml/github-copilot/the-harness-is-all-you-need-mostly/",
+  "final_url": "https://blog.github.com/ai-and-ml/github-copilot/the-harness-is-all-you-need-mostly/",
   "content_type": "article",
   "last_modified": "",
   "fetched_title": "The harness is all you need (mostly) - The GitHub Blog",
   "meta_description": "A practical GitHub Copilot workflow for prototyping, planning, implementing, and reviewing software without chasing every new AI tool.",
   "og_title": "The harness is all you need (mostly)",
   "og_description": "A practical GitHub Copilot workflow for prototyping, planning, implementing, and reviewing software without chasing every new AI tool.",
-  "og_image": "https://github.blog/wp-content/uploads/2026/01/generic-github-copilot-commit-logo.png",
+  "og_image": "https://blog.github.com/wp-content/uploads/2026/01/generic-github-copilot-commit-logo.png",
   "og_type": "article",
   "twitter_card": "summary_large_image",
   "twitter_image": "",
   "author": "Burke Holland",
   "publish_date": "2026-07-27",
-  "language": "en-US",
-  "canonical_url": "https://github.blog/ai-and-ml/github-copilot/the-harness-is-all-you-need-mostly/",
-  "word_count": 2916,
+  "language": "en",
+  "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/the-harness-is-all-you-need-mostly/",
+  "word_count": 3030,
   "reading_time_min": 15,
   "outline": [
+    {
+      "level": 1,
+      "text": "The harness is all you need (mostly)"
+    },
+    {
+      "level": 2,
+      "text": "Disclaimers"
+    },
     {
       "level": 2,
       "text": "1. Pick a tool, any tool"
@@ -60,27 +68,23 @@
     },
     {
       "level": 2,
-      "text": "Tags:"
-    },
-    {
-      "level": 2,
-      "text": "Written by"
-    },
-    {
-      "level": 2,
-      "text": "Related posts"
+      "text": "Explore more from GitHub"
     },
     {
       "level": 3,
-      "text": "More agents, fewer blind spots: Inside GitHub Copilot code review"
+      "text": "Docs"
     },
     {
       "level": 3,
-      "text": "How to choose the next safe step in application modernization"
+      "text": "GitHub"
     },
     {
       "level": 3,
-      "text": "Build once, run on any agent: A practical guide to agent skills"
+      "text": "Customer stories"
+    },
+    {
+      "level": 3,
+      "text": "GitHub Podcast"
     },
     {
       "level": 2,
