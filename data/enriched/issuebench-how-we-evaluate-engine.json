@@ -1,12 +1,12 @@
 {
   "slug": "issuebench-how-we-evaluate-engine",
   "url": "https://blog.langchain.com/issuebench-how-we-evaluate-engine",
-  "crawled_at": "2026-12-07T21:26:45.817796+00:00",
+  "crawled_at": "2026-12-15T04:31:04.572861+00:00",
   "status": "ok",
   "http_status": 200,
   "final_url": "https://www.langchain.com/blog/issuebench-how-we-evaluate-engine",
   "content_type": "article",
-  "last_modified": "Mon, 07 Dec 2026 21:26:46 GMT",
+  "last_modified": "Tue, 15 Dec 2026 04:31:04 GMT",
   "fetched_title": "IssueBench - How We Evaluate Engine",
   "meta_description": "Learn how LangChain built IssueBench, a synthetic benchmark for evaluating how well LangSmith Engine identifies, categorizes, and groups issues in agent traces.",
   "og_title": "IssueBench - How We Evaluate Engine",
@@ -19,7 +19,7 @@
   "publish_date": "2026-07-20",
   "language": "en",
   "canonical_url": "https://www.langchain.com/blog/issuebench-how-we-evaluate-engine",
-  "word_count": 1276,
+  "word_count": 1278,
   "reading_time_min": 6,
   "outline": [
     {

@@ -1,7 +1,7 @@
 {
   "slug": "clawbench-can-ai-agents-complete-everyday-online-tasks",
   "url": "https://huggingface.co/papers/2604.08523",
-  "crawled_at": "2026-12-07T21:25:52.338831+00:00",
+  "crawled_at": "2026-12-15T04:30:14.402767+00:00",
   "status": "ok",
   "http_status": 200,
   "final_url": "https://huggingface.co/papers/2604.08523",
@@ -15,6 +15,7 @@
   "og_type": "website",
   "twitter_card": "summary_large_image",
   "twitter_image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2604.08523/gradient.png",
+  "language": "en",
   "canonical_url": "https://huggingface.co/papers/2604.08523",
   "word_count": 828,
   "reading_time_min": 4,
@@ -41,7 +42,7 @@
     },
     {
       "level": 3,
-      "text": "Spaces citing this paper3"
+      "text": "Spaces citing this paper4"
     },
     {
       "level": 2,

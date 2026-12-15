@@ -1,7 +1,7 @@
 {
   "slug": "citadel",
   "url": "https://github.com/SethGammon/Citadel",
-  "crawled_at": "2026-12-07T21:25:48.494770+00:00",
+  "crawled_at": "2026-12-15T04:30:10.156058+00:00",
   "status": "ok",
   "http_status": 200,
   "final_url": "https://github.com/SethGammon/Citadel",
@@ -9,7 +9,7 @@
   "last_modified": "",
   "github_stars": 943,
   "github_forks": 85,
-  "github_open_issues": 2,
+  "github_open_issues": 0,
   "github_topics": [
     "agent-orchestration",
     "agent-workflow",
@@ -23,21 +23,21 @@
   "github_language": "JavaScript",
   "github_description": "The operating layer for Claude Code + OpenAI Codex: persistent project memory, intent routing, safety hooks, cost telemetry, and parallel agent fleets.",
   "github_created": "2026-03-20",
-  "github_updated": "2026-12-06",
-  "github_pushed": "2026-12-03",
+  "github_updated": "2026-12-13",
+  "github_pushed": "2026-12-12",
   "github_license": "MIT",
   "github_homepage": "https://sethgammon.github.io/Citadel/",
   "fetched_title": "GitHub - SethGammon/Citadel: The operating layer for Claude Code + OpenAI Codex: persistent project memory, intent routing, safety hooks, cost telemetry, and parallel agent fleets. \u00b7 GitHub",
   "meta_description": "The operating layer for Claude Code + OpenAI Codex: persistent project memory, intent routing, safety hooks, cost telemetry, and parallel agent fleets. - SethGammon/Citadel",
   "og_title": "GitHub - SethGammon/Citadel: The operating layer for Claude Code + OpenAI Codex: persistent project memory, intent routing, safety hooks, cost telemetry, and parallel agent fleets.",
   "og_description": "The operating layer for Claude Code + OpenAI Codex: persistent project memory, intent routing, safety hooks, cost telemetry, and parallel agent fleets. - SethGammon/Citadel",
-  "og_image": "https://opengraph.githubassets.com/28c0972327b1b0cf123b5e886ebc1390aef8e3e9dc794025943dc156d9d3dffd/SethGammon/Citadel",
+  "og_image": "https://opengraph.githubassets.com/28eb05fb8cd9d19d8c48b205cea13a739bf2a7f58bd97de74c4e865c9610d262/SethGammon/Citadel",
   "og_type": "object",
   "twitter_card": "summary_large_image",
-  "twitter_image": "https://opengraph.githubassets.com/28c0972327b1b0cf123b5e886ebc1390aef8e3e9dc794025943dc156d9d3dffd/SethGammon/Citadel",
+  "twitter_image": "https://opengraph.githubassets.com/28eb05fb8cd9d19d8c48b205cea13a739bf2a7f58bd97de74c4e865c9610d262/SethGammon/Citadel",
   "language": "en",
-  "word_count": 2026,
-  "reading_time_min": 10,
+  "word_count": 1645,
+  "reading_time_min": 8,
   "outline": [
     {
       "level": 2,
@@ -56,8 +56,8 @@
       "text": "Repository files navigation"
     },
     {
-      "level": 1,
-      "text": "Citadel"
+      "level": 2,
+      "text": "Try it without installing the plugin"
     },
     {
       "level": 2,
@@ -72,16 +72,8 @@
       "text": "Claude Code"
     },
     {
-      "level": 3,
-      "text": "Prefer to have your agent install it?"
-    },
-    {
       "level": 2,
       "text": "Start using it"
-    },
-    {
-      "level": 2,
-      "text": "When Citadel is useful"
     },
     {
       "level": 2,
@@ -98,10 +90,6 @@
     {
       "level": 2,
       "text": "Documentation"
-    },
-    {
-      "level": 2,
-      "text": "Common questions"
     },
     {
       "level": 2,

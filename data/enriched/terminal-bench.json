@@ -1,7 +1,7 @@
 {
   "slug": "terminal-bench",
   "url": "https://www.tbench.ai/",
-  "crawled_at": "2026-12-07T21:27:29.178539+00:00",
+  "crawled_at": "2026-12-15T04:31:49.589050+00:00",
   "status": "ok",
   "http_status": 200,
   "final_url": "https://www.tbench.ai/",
@@ -16,8 +16,8 @@
   "twitter_card": "summary_large_image",
   "twitter_image": "https://www.tbench.ai/terminal-bench-twitter-1200x630.png",
   "language": "en",
-  "word_count": 963,
-  "reading_time_min": 5,
+  "word_count": 56,
+  "reading_time_min": 1,
   "outline": [
     {
       "level": 1,

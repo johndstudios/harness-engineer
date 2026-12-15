@@ -1,7 +1,7 @@
 {
   "slug": "building-durable-ai-agents",
   "url": "https://practicalai.fm/363",
-  "crawled_at": "2026-12-07T21:25:43.608068+00:00",
+  "crawled_at": "2026-12-15T04:30:04.789515+00:00",
   "status": "ok",
   "http_status": 200,
   "final_url": "https://practicalai.show/363",
@@ -18,7 +18,7 @@
   "publish_date": "2026-07-09",
   "language": "en",
   "canonical_url": "https://practicalai.show/363",
-  "word_count": 9100,
+  "word_count": 9102,
   "reading_time_min": 46,
   "outline": [
     {
@@ -43,6 +43,10 @@
     },
     {
       "level": 3,
+      "text": "Building Safer AI Agents: Zero Trust & Risk Management"
+    },
+    {
+      "level": 3,
       "text": "AI Street Cred in 4 Bits or Less \u2014 How to Talk Quantization at a Holiday Party"
     },
     {
@@ -52,10 +56,6 @@
     {
       "level": 3,
       "text": "Building Human-Centered AI"
-    },
-    {
-      "level": 3,
-      "text": "Implementing Federated Learning to enhance Agentic AI"
     }
   ]
 }

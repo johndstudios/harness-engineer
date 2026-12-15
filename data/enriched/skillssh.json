@@ -1,7 +1,7 @@
 {
   "slug": "skillssh",
   "url": "https://skills.sh",
-  "crawled_at": "2026-12-07T21:27:20.968339+00:00",
+  "crawled_at": "2026-12-15T04:31:41.091847+00:00",
   "status": "ok",
   "http_status": 200,
   "final_url": "https://www.skills.sh/",
@@ -17,8 +17,8 @@
   "twitter_image": "https://www.skills.sh/og.jpeg",
   "language": "en",
   "canonical_url": "https://www.skills.sh",
-  "word_count": 679,
-  "reading_time_min": 3,
+  "word_count": 707,
+  "reading_time_min": 4,
   "outline": [
     {
       "level": 1,
@@ -82,7 +82,7 @@
     },
     {
       "level": 3,
-      "text": "ui-taste"
+      "text": "handoff"
     },
     {
       "level": 3,
@@ -94,6 +94,10 @@
     },
     {
       "level": 3,
+      "text": "ui-taste"
+    },
+    {
+      "level": 3,
       "text": "ai-video-generation"
     },
     {
@@ -102,31 +106,15 @@
     },
     {
       "level": 3,
-      "text": "codebase-design"
-    },
-    {
-      "level": 3,
-      "text": "teach"
-    },
-    {
-      "level": 3,
       "text": "remotion-best-practices"
     },
     {
       "level": 3,
-      "text": "diagnosing-bugs"
+      "text": "codebase-design"
     },
     {
       "level": 3,
       "text": "hyperframes-animation"
-    },
-    {
-      "level": 3,
-      "text": "code-review"
-    },
-    {
-      "level": 3,
-      "text": "ai-image-generation"
     },
     {
       "level": 3,
@@ -138,7 +126,19 @@
     },
     {
       "level": 3,
+      "text": "lark-workflow-meeting-summary"
+    },
+    {
+      "level": 3,
       "text": "lark-workflow-standup-report"
+    },
+    {
+      "level": 3,
+      "text": "web-design-guidelines"
+    },
+    {
+      "level": 3,
+      "text": "ai-image-generation"
     }
   ]
 }

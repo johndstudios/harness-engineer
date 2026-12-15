@@ -1,7 +1,7 @@
 {
   "slug": "building-agents-with-the-claude-agent-sdk",
   "url": "https://claude.com/blog/building-agents-with-the-claude-agent-sdk",
-  "crawled_at": "2026-12-07T21:25:42.689676+00:00",
+  "crawled_at": "2026-12-15T04:30:03.863955+00:00",
   "status": "ok",
   "http_status": 200,
   "final_url": "https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk",
@@ -103,19 +103,19 @@
     },
     {
       "level": 3,
-      "text": "How Anthropic's engineers turn ideas into AI agents"
+      "text": "Don't let infrastructure slow down your agent build"
     },
     {
       "level": 3,
-      "text": "Migrating our Messages API to Rust"
+      "text": "Giving defenders the advantage in the AI transition"
     },
     {
       "level": 3,
-      "text": "The enterprise guide to securing coding agents"
+      "text": "Our PRs doubled every 45 days. Here's how code review kept up."
     },
     {
       "level": 3,
-      "text": "Using a \"chaos loop\" to harden the Claude Docs launch: 60 server errors across billions of requests"
+      "text": "Unhobbling agent harnesses"
     },
     {
       "level": 2,

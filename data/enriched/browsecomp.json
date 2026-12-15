@@ -1,7 +1,7 @@
 {
   "slug": "browsecomp",
   "url": "https://www.kaggle.com/benchmarks/openai/browsecomp",
-  "crawled_at": "2026-12-07T21:25:39.719591+00:00",
+  "crawled_at": "2026-12-15T04:30:00.919371+00:00",
   "status": "ok",
   "http_status": 200,
   "final_url": "https://www.kaggle.com/benchmarks/openai/browsecomp",

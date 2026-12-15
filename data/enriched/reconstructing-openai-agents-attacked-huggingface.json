@@ -1,7 +1,7 @@
 {
   "slug": "reconstructing-openai-agents-attacked-huggingface",
   "url": "https://practicalai.fm/366",
-  "crawled_at": "2026-12-07T21:27:16.215019+00:00",
+  "crawled_at": "2026-12-15T04:31:36.158749+00:00",
   "status": "ok",
   "http_status": 200,
   "final_url": "https://practicalai.show/366",
@@ -18,7 +18,7 @@
   "publish_date": "2026-07-30",
   "language": "en",
   "canonical_url": "https://practicalai.show/366",
-  "word_count": 7370,
+  "word_count": 7372,
   "reading_time_min": 37,
   "outline": [
     {
@@ -43,6 +43,10 @@
     },
     {
       "level": 3,
+      "text": "Building Safer AI Agents: Zero Trust & Risk Management"
+    },
+    {
+      "level": 3,
       "text": "AI Street Cred in 4 Bits or Less \u2014 How to Talk Quantization at a Holiday Party"
     },
     {
@@ -52,10 +56,6 @@
     {
       "level": 3,
       "text": "Building Human-Centered AI"
-    },
-    {
-      "level": 3,
-      "text": "Implementing Federated Learning to enhance Agentic AI"
     }
   ]
 }

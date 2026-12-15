@@ -1,12 +1,12 @@
 {
   "slug": "agent-frameworks-runtimes-and-harnesses-oh-my",
   "url": "https://blog.langchain.com/agent-frameworks-runtimes-and-harnesses-oh-my/",
-  "crawled_at": "2026-12-07T21:25:06.372229+00:00",
+  "crawled_at": "2026-12-15T04:29:26.650836+00:00",
   "status": "ok",
   "http_status": 200,
   "final_url": "https://www.langchain.com/blog/agent-frameworks-runtimes-and-harnesses-oh-my",
   "content_type": "article",
-  "last_modified": "Mon, 07 Dec 2026 21:25:06 GMT",
+  "last_modified": "Tue, 15 Dec 2026 04:29:27 GMT",
   "fetched_title": "Agent Frameworks, Runtimes, and Harnesses- oh my!",
   "meta_description": "Explore agent frameworks, runtimes, and harnesses. When to use LangChain, LangGraph, and DeepAgents for building AI agents.",
   "og_title": "Agent Frameworks, Runtimes, and Harnesses- oh my!",
@@ -19,7 +19,7 @@
   "publish_date": "2025-10-25",
   "language": "en",
   "canonical_url": "https://www.langchain.com/blog/agent-frameworks-runtimes-and-harnesses-oh-my",
-  "word_count": 848,
+  "word_count": 856,
   "reading_time_min": 4,
   "outline": [
     {
